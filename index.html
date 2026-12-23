@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoWa Jump</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="manifest" href="pwa/manifest.webmanifest">
+<meta name="theme-color" content="#ffd400">
+<link rel="icon" href="pwa/icono-192.png">
+<link rel="apple-touch-icon" href="pwa/icono-192.png">
+</head>
+<body class="inicio">
+
+<header class="tapa">
+  <div class="tapa-rayos" aria-hidden="true"></div>
+  <div class="tapa-contenido">
+    <p class="tapa-numero"><span id="tapa-num"></span><span id="tapa-fecha"></span></p>
+    <h1 class="cabezal" id="cabezal"></h1>
+    <p class="tapa-lema" id="tapa-lema"></p>
+    <div class="tapa-cuerpo">
+      <a class="tapa-lamina" id="tapa-lamina" href="#"></a>
+      <ul class="tapa-titulares" id="tapa-titulares"></ul>
+    </div>
+    <div class="tapa-acciones">
+      <a class="boton boton-rojo" id="empezar" href="#">Empezar a leer</a>
+      <a class="boton" href="#sumario">Ver el sumario</a>
+    </div>
+  </div>
+</header>
+
+<p class="aviso" id="aviso" hidden></p>
+
+<main>
+  <section id="sumario" class="seccion">
+    <h2>En este número</h2>
+    <p class="bajada" id="sumario-bajada"></p>
+    <ol class="sumario" id="lista-sumario"></ol>
+  </section>
+
+  <section id="galeria" class="seccion">
+    <h2>Galería</h2>
+    <p class="bajada" id="galeria-bajada"></p>
+    <ul class="galeria" id="lista-galeria"></ul>
+  </section>
+
+  <section id="sumate" class="seccion">
+    <div class="sumate">
+      <h2>Publicá en PoWa Jump</h2>
+      <p class="bajada">Si dibujás manga o historieta, los lugares de este número son para vos.</p>
+      <ul class="sumate-lista">
+        <li><strong>Historia corta.</strong> Un one-shot que empieza y termina, de 8 a 20 páginas.</li>
+        <li><strong>Piloto.</strong> El primer capítulo de algo que podría seguir. Si los lectores lo votan, vuelve en el número siguiente.</li>
+        <li><strong>Ilustración suelta.</strong> Para la galería, si todavía no tenés una historia armada.</li>
+      </ul>
+      <p>Tu obra sigue siendo tuya: la revista la publica con tu nombre y tus redes, y la bajamos cuando lo pidas.</p>
+      <p class="sumate-contacto" id="sumate-contacto"></p>
+      <a class="boton" id="sumate-muestra" href="#" hidden>Mirá cómo se lee una historia</a>
+    </div>
+  </section>
+
+  <section id="votar" class="seccion">
+    <form class="cupon" id="cupon">
+      <h2 id="cupon-titulo">¿Cuál tiene que seguir?</h2>
+      <p class="bajada" id="cupon-bajada"></p>
+      <ul class="cupon-opciones" id="cupon-opciones"></ul>
+      <div class="cupon-comentario">
+        <label for="cupon-comentario" id="cupon-etiqueta">¿Qué te gustó, o qué más querés decirnos?</label>
+        <p class="cupon-ayuda" id="cupon-ayuda">Es opcional. Puede ser por qué elegiste esas historias, qué le cambiarías a alguna o qué te gustaría leer en la revista.</p>
+        <textarea id="cupon-comentario" name="comentario" rows="4" aria-describedby="cupon-ayuda"></textarea>
+        <p class="cupon-cuenta" id="cupon-cuenta"></p>
+      </div>
+      <div class="cupon-pie">
+        <button class="boton boton-rojo" type="submit" id="cupon-boton">Guardar mi voto</button>
+        <p class="cupon-estado" id="cupon-estado" role="status"></p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="pie">
+  <p id="pie-texto"></p>
+  <p>Cada obra es de quien la dibujó. La revista solo la publica.</p>
+</footer>
+
+<dialog class="lamina" id="lamina">
+  <div class="lamina-imagen" id="lamina-imagen"></div>
+  <p class="lamina-texto" id="lamina-texto"></p>
+  <form method="dialog"><button class="boton">Cerrar</button></form>
+</dialog>
+
+<script src="js/comun.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="manifest" href="pwa/manifest.webmanifest">
+<meta name="theme-color" content="#ffd400">
+<link rel="icon" href="pwa/icono-192.png">
+<link rel="apple-touch-icon" href="pwa/icono-192.png">
+</head>
+<body class="lector">
+
+<header class="lector-barra">
+  <a class="lector-volver" href="index.html#sumario">Sumario</a>
+  <p class="lector-titulo" id="titulo"></p>
+  <button class="lector-modo" type="button" id="modo"></button>
+</header>
+
+<main class="lector-escena" id="escena">
+  <p class="lector-pista" id="pista" hidden></p>
+  <div class="lector-hoja" id="hoja"></div>
+  <button class="lector-zona lector-zona-izq" type="button" id="zona-izq"></button>
+  <button class="lector-zona lector-zona-der" type="button" id="zona-der"></button>
+</main>
+
+<footer class="lector-pie" id="pie">
+  <button type="button" class="boton" id="anterior">Anterior</button>
+  <p class="lector-cuenta" id="cuenta" aria-live="polite"></p>
+  <button type="button" class="boton" id="siguiente">Siguiente</button>
+</footer>
+
+<script src="js/comun.js"></script>
+<script src="js/lector.js"></script>
+</body>
+</html>

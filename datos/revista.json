@@ -1,0 +1,36 @@
+{
+  "nombre": "PoWa Jump",
+  "lema": "Historietas cortas hechas en Argentina. Vos elegís cuál sigue.",
+  "numero": 0,
+  "fecha": "Diciembre 2026",
+  "portada": "tapa/numero-0.png",
+  "aviso": "Número 0: todavía no hay historias publicadas. Los lugares están libres para quien quiera sumarse.",
+  "maxVotos": 3,
+  "lugares": 5,
+  "lugaresGaleria": 6,
+  "contacto": "",
+  "muestra": {
+    "id": "muestra",
+    "titulo": "Historia de muestra",
+    "autor": "PoWa Jump",
+    "bio": "Estas páginas son de relleno: sirven para ver cómo se lee una historia en la revista.",
+    "tipo": "one-shot",
+    "sentido": "rtl",
+    "papel": "verde",
+    "relleno": 8,
+    "semilla": 11,
+    "paginas": [
+      "muestra/paginas/01.png",
+      "muestra/paginas/02.png",
+      "muestra/paginas/03.png",
+      "muestra/paginas/04.png",
+      "muestra/paginas/05.png",
+      "muestra/paginas/06.png",
+      "muestra/paginas/07.png",
+      "muestra/paginas/08.png",
+      "muestra/paginas/09.png"
+    ]
+  },
+  "obras": [],
+  "galeria": []
+}

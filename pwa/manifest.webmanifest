@@ -1,0 +1,16 @@
+{
+  "name": "PoWa Jump",
+  "short_name": "PoWa Jump",
+  "description": "Revista digital de manga e historieta hecha en Argentina.",
+  "lang": "es-AR",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffd400",
+  "theme_color": "#ffd400",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
